@@ -232,6 +232,22 @@ header > nav {
     cursor: pointer;
 }
 
+#greenBtn {
+    background-color: #C8CEC0;
+}
+
+#pinkBtn {
+    background-color: #D6B0B7;
+}
+
+#purpleBtn {
+    background-color: #EAE2ED;
+}
+
+#beigeBtn {
+    background-color: #D6CEAC;
+}
+
 /* ========================================
    RETAILER SEKTION
    Logoer for forhandlere af LUMINA Audio
