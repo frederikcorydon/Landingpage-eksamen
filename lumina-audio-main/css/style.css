@@ -235,11 +235,11 @@ header > nav {
 }
 
 #greenBtn {
-    background-color: #C8CEC0;
+background-color: rgb(87, 114, 83);
 }
 
 #pinkBtn {
-    background-color: #D6B0B7;
+background-color: rgb(181, 154, 203);
 }
 
 #purpleBtn {
