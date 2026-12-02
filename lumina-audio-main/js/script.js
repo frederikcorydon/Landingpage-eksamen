@@ -11,5 +11,5 @@ const speaker = document.getElementById("speaker");
 const greenBtn = document.getElementById("greenBtn");
 
 greenBtn.addEventListener("click", function() {
-    speaker.src = "img/green.png";
+    speaker.src = "img/greenspeaker.png";
 });
