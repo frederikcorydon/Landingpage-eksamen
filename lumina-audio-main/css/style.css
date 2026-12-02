@@ -184,7 +184,9 @@ header > nav {
     display: none;
 }
 
-
+.modal.active {
+    display: flex;
+}
 
 /* ========================================
    RETAILER SEKTION
