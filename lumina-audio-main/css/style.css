@@ -224,6 +224,14 @@ header > nav {
     z-index: 2;
 }
 
+.color-picker button {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
 /* ========================================
    RETAILER SEKTION
    Logoer for forhandlere af LUMINA Audio
