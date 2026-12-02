@@ -2,9 +2,16 @@
 
 const orderBtn = document.getElementById("orderBtn");
 const myModal = document.getElementById("myModal");
+const closeBtn = document.querySelector(".close");
 
+// Åbner modal
 orderBtn.addEventListener("click", function() {
     myModal.classList.add("active");
+});
+
+// Lukker modal
+closeBtn.addEventListener("click", function() {
+    myModal.classList.remove("active");
 });
 
 const speaker = document.getElementById("speaker");
@@ -19,7 +26,7 @@ greenBtn.addEventListener("click", function() {
 });
 
 pinkBtn.addEventListener("click", function() {
-    speaker.src = "img/pink-.png";
+    speaker.src = "img/pink--removebg-preview.png";
 });
 
 purpleBtn.addEventListener("click", function() {
