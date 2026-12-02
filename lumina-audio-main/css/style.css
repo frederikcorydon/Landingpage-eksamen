@@ -214,7 +214,7 @@ header > nav {
 }
 
 .color-picker {
-
+    display: flex;
 
 
 }
