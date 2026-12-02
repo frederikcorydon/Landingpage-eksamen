@@ -180,6 +180,12 @@ header > nav {
     cursor: pointer;
 }
 
+.modal {
+    display: none;
+}
+
+
+
 /* ========================================
    RETAILER SEKTION
    Logoer for forhandlere af LUMINA Audio
