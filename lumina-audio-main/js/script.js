@@ -8,7 +8,11 @@ orderBtn.addEventListener("click", function() {
 });
 
 const speaker = document.getElementById("speaker");
+
 const greenBtn = document.getElementById("greenBtn");
+const pinkBtn = document.getElementById("pinkBtn");
+const purpleBtn = document.getElementById("purpleBtn");
+const beigeBtn = document.getElementById("beigeBtn");
 
 greenBtn.addEventListener("click", function() {
     speaker.src = "img/greenspeaker.png";
