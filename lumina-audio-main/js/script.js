@@ -6,3 +6,8 @@ const myModal = document.getElementById("myModal");
 orderBtn.addEventListener("click", function() {
     myModal.classList.add("active");
 });
+
+const speaker = document.getElementById("speaker");
+const greenBtn = document.getElementById("greenBtn");
+
+
