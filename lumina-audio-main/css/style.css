@@ -180,6 +180,8 @@ header > nav {
     cursor: pointer;
 }
 
+/* Styling af "modal"-knappen (pop-up vinduet) */ 
+
 .modal {
     display: none;
     position: fixed;
