@@ -215,7 +215,7 @@ header > nav {
 
 .color-picker {
     display: flex;
-
+    flex-direction: column;
 
 }
 
