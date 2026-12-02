@@ -213,6 +213,8 @@ header > nav {
     cursor: pointer;
 }
 
+/* Color Picker = farvevælger til speaker billedet (produktbilledet)  */ 
+
 .color-picker {
     display: flex;
     flex-direction: column;
