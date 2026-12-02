@@ -16,4 +16,7 @@ const beigeBtn = document.getElementById("beigeBtn");
 
 greenBtn.addEventListener("click", function() {
     speaker.src = "img/greenspeaker.png";
+    speaker.src = "img/pink-.png";
+    speaker.src = "img/purplespeaker.png";
+    speaker.src = "img/beigespeaker.png";
 });
