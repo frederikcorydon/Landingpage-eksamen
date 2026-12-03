@@ -309,13 +309,13 @@ header > nav {
 /* Placerer de tre billedkort på én vandret række */
 .carousel-cards {
     display: flex;
-    align-items: center;
+    align-items: center; /*	Centrerer billedkortene vertikalt */
     gap: 24px;
 }
 
 /* Styling af hvert enkelt billedkort */
 .carousel-cards > div {
-    flex: 1;
+    flex: 1.5; /* Giver midterbilledet mere plads */
     position: relative;
     overflow: hidden;
     border-radius: 24px;
@@ -324,13 +324,13 @@ header > nav {
 /* Venstre og højre billede */
 .carousel-card-1,
 .carousel-card-3 {
-    transform: scale(0.75);
+    transform: scale(0.75); /* Gør sidebillederne mindre */
     opacity: 0.6;
 }
 
 /* Midterste billede */
 .carousel-card-2 {
-    transform: scale(1);
+    transform: scale(1); /* Bevarer midterbilledets fulde størrelse */
     opacity: 1;
 }
 
