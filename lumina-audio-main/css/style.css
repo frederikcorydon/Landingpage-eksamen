@@ -489,6 +489,11 @@ header > nav {
 .app-downloads img:first-child {
     height: 60px;
 }
+
+.app-downloads .apple-logo {
+    transform: scale(0.8);
+}
+
 .section-label {
     width: 100%;
     padding: 20px;
