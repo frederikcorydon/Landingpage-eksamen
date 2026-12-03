@@ -321,6 +321,19 @@ header > nav {
     border-radius: 24px;
 }
 
+/* Venstre og højre billede */
+.carousel-card-1,
+.carousel-card-3 {
+    transform: scale(0.75);
+    opacity: 0.6;
+}
+
+/* Midterste billede */
+.carousel-card-2 {
+    transform: scale(1);
+    opacity: 1;
+}
+
 /* Størrelse og beskæring af billederne i kortene */
 .carousel-cards > div img {
     display: block;
