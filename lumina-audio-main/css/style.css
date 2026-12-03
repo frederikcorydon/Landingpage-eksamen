@@ -314,7 +314,7 @@ header > nav {
 }
 
 /* Styling af hvert enkelt billedkort */
-.carousel-cards > div {
+.carousel-cards > div { /* Med > = børn (child).  Uden > (med mellemrum) = børn, børnebørn og alle øvrige efterkommere. */
     flex: 1.5; /* Giver midterbilledet mere plads */
     position: relative;
     overflow: hidden;
