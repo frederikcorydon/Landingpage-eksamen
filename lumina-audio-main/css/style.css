@@ -309,7 +309,7 @@ header > nav {
 /* Placerer de tre billedkort på én vandret række */
 .carousel-cards {
     display: flex;
-    align-items: stretch;
+    align-items: center;
     gap: 24px;
 }
 
