@@ -315,6 +315,7 @@ header > nav {
 
 /* Styling af hvert enkelt billedkort */
 .carousel-cards > div { /* Med > = børn (child).  Uden > (med mellemrum) = børn, børnebørn og alle øvrige efterkommere. */
+                        /* Jeg fortæller CSS, at den skal finde klassen .carousel-cards og kun style de div-elementer, som er dens direkte børn. */
     flex: 1.5; /* Giver midterbilledet mere plads */
     position: relative;
     overflow: hidden;
