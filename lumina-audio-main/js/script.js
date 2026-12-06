@@ -48,7 +48,7 @@ function updateActiveCard() {
         card.classList.remove("active");
     });
 
-    cards[1].classList.add("active");
+    cards[1].classList.add("active"); // Husk, at JavaScript tæller fra 0. Derfor er cards[1] det andet element.
 }
 
 
