@@ -62,6 +62,9 @@ const rightArrow = document.querySelector(".carousel-arrow-right"); // Højre bi
 rightArrow.addEventListener("click", function() {
 
     carouselCards.appendChild(carouselCards.firstElementChild); // appendChild placerer elementet bagerst.
+    
+    updateActiveCard();
+    
 });
 
 // Venstre navigationspil
@@ -69,6 +72,8 @@ rightArrow.addEventListener("click", function() {
 leftArrow.addEventListener("click", function() {
 
     carouselCards.prepend(carouselCards.lastElementChild); // prependChild placerer elementet forrest.
+    
+    updateActiveCard();
 
 });
 
