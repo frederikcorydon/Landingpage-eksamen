@@ -64,7 +64,7 @@ rightArrow.addEventListener("click", function() {
     carouselCards.appendChild(carouselCards.firstElementChild); // appendChild placerer elementet bagerst.
     
     updateActiveCard();
-    
+
 });
 
 // Venstre navigationspil
@@ -76,4 +76,8 @@ leftArrow.addEventListener("click", function() {
     updateActiveCard();
 
 });
+
+// Carousel-dots gøres aktive, så de følger billederne
+const carouselDots = document.querySelectorAll(".carousel-dot");
+
 
