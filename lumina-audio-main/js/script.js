@@ -36,3 +36,12 @@ purpleBtn.addEventListener("click", function() {
 beigeBtn.addEventListener("click", function() {
     speaker.src = "img/beigespeaker.png";
 });
+
+// Lifestyle Carousel
+
+const carouselCards = document.querySelector(".carousel-cards"); // Containeren med alle tre billedkort
+
+const leftArrow = document.querySelector(".carousel-arrow-left");  // Venstre billedpil
+
+const rightArrow = document.querySelector(".carousel-arrow-right"); // Højre billedpil
+
