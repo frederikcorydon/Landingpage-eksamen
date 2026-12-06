@@ -45,3 +45,7 @@ const leftArrow = document.querySelector(".carousel-arrow-left");  // Venstre bi
 
 const rightArrow = document.querySelector(".carousel-arrow-right"); // Højre billedpil
 
+rightArrow.addEventListener("click", function() {
+
+    carouselCards.appendChild(carouselCards.firstElementChild);
+});
