@@ -39,6 +39,7 @@ beigeBtn.addEventListener("click", function() {
 
 // Lifestyle Carousel
 
+// Højre navigationspil
 const carouselCards = document.querySelector(".carousel-cards"); // Containeren med alle tre billedkort
 
 const leftArrow = document.querySelector(".carousel-arrow-left");  // Venstre billedpil
@@ -49,3 +50,12 @@ rightArrow.addEventListener("click", function() {
 
     carouselCards.appendChild(carouselCards.firstElementChild);
 });
+
+// Venstre navigationspil
+
+leftArrow.addEventListener("click", function() {
+
+    carouselCards.prepend(carouselCards.lastElementChild);
+
+});
+
