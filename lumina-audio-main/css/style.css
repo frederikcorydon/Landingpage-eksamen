@@ -322,16 +322,15 @@ header > nav {
     border-radius: 24px;
 }
 
-/* Venstre og højre billede */
-.carousel-card-1,
-.carousel-card-3 {
-    transform: scale(0.75); /* Gør sidebillederne mindre */
+/* Standardstyling af alle carousel cards */
+.carousel-card {
+    transform: scale(0.75);
     opacity: 0.6;
 }
 
-/* Midterste billede */
-.carousel-card-2 {
-    transform: scale(1); /* Bevarer midterbilledets fulde størrelse */
+/* Fremhæver det aktive carousel card */
+.carousel-card.active {
+    transform: scale(1);
     opacity: 1;
 }
 
