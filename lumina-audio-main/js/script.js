@@ -39,6 +39,19 @@ beigeBtn.addEventListener("click", function() {
 
 // Lifestyle Carousel
 
+//forEach loop der skal fremhæve det midterste kort
+function updateActiveCard() {
+
+    const cards = carouselCards.querySelectorAll(".carousel-card");
+
+    cards.forEach(function(card) {
+        card.classList.remove("active");
+    });
+
+    cards[1].classList.add("active");
+}
+
+
 // Højre navigationspil
 const carouselCards = document.querySelector(".carousel-cards"); // Containeren med alle tre billedkort
 
