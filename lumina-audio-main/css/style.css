@@ -326,6 +326,7 @@ header > nav {
 .carousel-card {
     transform: scale(0.75);
     opacity: 0.6;
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
 }
 
 /* Fremhæver det aktive carousel card */
