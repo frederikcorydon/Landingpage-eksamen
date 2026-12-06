@@ -48,14 +48,14 @@ const rightArrow = document.querySelector(".carousel-arrow-right"); // Højre bi
 
 rightArrow.addEventListener("click", function() {
 
-    carouselCards.appendChild(carouselCards.firstElementChild);
+    carouselCards.appendChild(carouselCards.firstElementChild); // appendChild placerer elementet bagerst.
 });
 
 // Venstre navigationspil
 
 leftArrow.addEventListener("click", function() {
 
-    carouselCards.prepend(carouselCards.lastElementChild);
+    carouselCards.prepend(carouselCards.lastElementChild); // prependChild placerer elementet forrest.
 
 });
 
