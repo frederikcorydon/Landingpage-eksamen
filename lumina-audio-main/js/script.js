@@ -79,5 +79,7 @@ leftArrow.addEventListener("click", function() {
 
 // Carousel-dots gøres aktive, så de følger billederne
 const carouselDots = document.querySelectorAll(".carousel-dot");
+let activeIndex = 1; // JavaScript tæller fra 0. Derfor har den midterste indikator indeks 1. 
+// Der bruges let og ikke const, fordi værdien af activeIndex skal ændre sig, når brugeren klikker på navigationspilene.
 
 
