@@ -39,7 +39,7 @@ beigeBtn.addEventListener("click", function() {
 
 // Lifestyle Carousel
 
-//forEach loop der skal fremhæve det midterste kort
+//laver funktionen updateActiveCard og forEach loop der skal fremhæve det midterste kort
 function updateActiveCard() {
 
     const cards = carouselCards.querySelectorAll(".carousel-card");
@@ -49,6 +49,17 @@ function updateActiveCard() {
     });
 
     cards[1].classList.add("active"); // Husk, at JavaScript tæller fra 0. Derfor er cards[1] det andet element.
+}
+
+// Opretter funktion til prik indikatorerne
+function updateDots() {
+
+    carouselDots.forEach(function(dot) {
+        dot.classList.remove("active");
+    });
+
+    carouselDots[activeIndex].classList.add("active");
+
 }
 
 
@@ -79,7 +90,10 @@ leftArrow.addEventListener("click", function() {
 
 // Carousel-dots gøres aktive, så de følger billederne
 const carouselDots = document.querySelectorAll(".carousel-dot");
-let activeIndex = 1; // JavaScript tæller fra 0. Derfor har den midterste indikator indeks 1. 
+let activeIndex = 1; // Holder styr på hvilken indikator der skal være aktiv
+
+// JavaScript tæller fra 0. Derfor har den midterste indikator indeks 1. 
 // Der bruges let og ikke const, fordi værdien af activeIndex skal ændre sig, når brugeren klikker på navigationspilene.
+
 
 
