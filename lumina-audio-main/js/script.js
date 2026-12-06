@@ -73,8 +73,23 @@ const rightArrow = document.querySelector(".carousel-arrow-right"); // Højre bi
 rightArrow.addEventListener("click", function() {
 
     carouselCards.appendChild(carouselCards.firstElementChild); // appendChild placerer elementet bagerst.
-    
+    activeIndex = activeIndex + 1;
+
+    if (activeIndex > 2) {
+    activeIndex = 0;
+    }
+
+
     updateActiveCard();
+    updateDots();
+
+// activeIndex = activeIndex + 1;  
+// Her lægger vi 1 til variablens nuværende værdi, så vi bevæger brugeren videre til næste indikator.
+
+// if (activeIndex > 2) {activeIndex = 0;}  
+// Her fortæller vi JavaScript, at hvis værdien bliver større end 2, skal vi starte forfra ved 0. Det sikrer, at indikatorerne fortsætter i et loop.
+
+
 
 });
 
