@@ -95,8 +95,8 @@ rightArrow.addEventListener("click", function() {
     carouselCards.appendChild(carouselCards.firstElementChild); // appendChild placerer elementet bagerst.
     activeIndex = activeIndex + 1;
 
-    if (activeIndex > 2) {
-    activeIndex = 0;
+    if (activeIndex < 0) {
+    activeIndex = 2;
     }
 
     updateActiveCard();
