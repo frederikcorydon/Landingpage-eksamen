@@ -16,6 +16,12 @@ body {
     padding: 0;
 }
 
+/* Tilføjer glidende scrolling til hjemmesiden */
+
+html {
+    scroll-behavior: smooth;
+}
+
 /* Sidens grundlæggende baggrundsfarve */
 
 body {
