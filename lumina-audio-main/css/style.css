@@ -174,8 +174,14 @@ header > nav {
 .scroll-arrow {position: absolute;
     bottom: 30px;
     left: 50%;
-    transform: translateX(-50%);}/* Størrelse på navigationspilen */
-.scroll-arrow img {width: 40px;}
+    transform: translateX(-50%);
+    transition: opacity 0.4s ease-in-out;
+}
+
+/* Størrelse på navigationspilen */
+.scroll-arrow img {
+    width: 40px;
+}
 
 /* Styling af "Order now"-knappen */
 .hero-button {
