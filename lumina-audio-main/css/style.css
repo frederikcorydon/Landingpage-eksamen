@@ -218,6 +218,10 @@ header > nav {
     border: none;
     font-size: 25px;
     cursor: pointer;
+
+    position: absolute;
+    top: 20px;
+    right: 20px;
 }
 
 /* Color Picker = farvevælger til speaker billedet (produktbilledet)  */ 
