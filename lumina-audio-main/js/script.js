@@ -116,5 +116,14 @@ let activeIndex = 1; // Holder styr på hvilken indikator der skal være aktiv
 // JavaScript tæller fra 0. Derfor har den midterste indikator indeks 1. 
 // Der bruges let og ikke const, fordi værdien af activeIndex skal ændre sig, når brugeren klikker på navigationspilene.
 
+// Skjuler navigationspilen ved scrolling
+const scrollArrow = document.getElementById("scrollArrow");
 
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 100) {
+        scrollArrow.classList.add("hidden");
+    } else {
+        scrollArrow.classList.remove("hidden");
+    }
+});
 
