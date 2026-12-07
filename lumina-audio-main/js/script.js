@@ -36,6 +36,7 @@ function updateActiveColor(selectedButton) {
 greenBtn.addEventListener("click", function() {
     speaker.src = "img/greenspeaker.png";
     updateActiveColor(greenBtn);
+    productArea.style.setProperty("--glow", "rgba(87, 114, 83, 0.65)");
 });
 
 pinkBtn.addEventListener("click", function() {
