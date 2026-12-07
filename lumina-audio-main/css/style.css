@@ -280,6 +280,12 @@ header > nav {
     cursor: pointer;
 }
 
+/* Indikator for den valgte produktfarve */
+.color-picker button.active {
+    outline: 2px solid black;
+    outline-offset: 3px;
+}
+
 #greenBtn {
     background-color: rgb(87, 114, 83);
 }
