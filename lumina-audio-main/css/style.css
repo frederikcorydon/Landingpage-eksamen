@@ -176,11 +176,12 @@ header > nav {
     left: 50%;
     transform: translateX(-50%);
     transition: opacity 0.4s ease-in-out;
+    z-index: 2;
 }
 
 /* Størrelse på navigationspilen */
 .scroll-arrow img {
-    width: 40px;
+    width: 60px;
 }
 
 /* Skjuler navigationspilen */
