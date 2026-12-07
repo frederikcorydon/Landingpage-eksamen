@@ -183,6 +183,12 @@ header > nav {
     width: 40px;
 }
 
+/* Skjuler navigationspilen */
+.scroll-arrow.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
 /* Styling af "Order now"-knappen */
 .hero-button {
     padding: 16px 28px;
