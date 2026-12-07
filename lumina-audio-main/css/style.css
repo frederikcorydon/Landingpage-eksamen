@@ -431,11 +431,15 @@ header > nav {
 
     border-radius: 50%;
     background-color: #C8C5C1;
+
+    transition: all 0.4s ease-in-out;
 }
 
 /* Gør prikken for det aktive slide mørk */
 .carousel-dot.active {
     background-color: #1F1D1A;
+    width: 24px;
+    border-radius: 10px;
 }
 
 /* ========================================

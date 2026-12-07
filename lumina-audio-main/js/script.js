@@ -103,6 +103,11 @@ leftArrow.addEventListener("click", function() {
     updateDots();
 
 });
+// activeIndex = activeIndex - 1; = Vi trækker 1 fra variablens værdi
+
+// if (activeIndex < 0) {activeIndex = 2;} = 
+// Hvis værdien bliver mindre end 0, hopper vi tilbage til den sidste indikator
+
 
 // Carousel-dots gøres aktive, så de følger billederne
 const carouselDots = document.querySelectorAll(".carousel-dot");
