@@ -21,6 +21,17 @@ const pinkBtn = document.getElementById("pinkBtn");
 const purpleBtn = document.getElementById("purpleBtn");
 const beigeBtn = document.getElementById("beigeBtn");
 
+// Få den sorte ring til at følge den valgte farve
+const colorButtons = document.querySelectorAll(".color-picker button");
+
+function updateActiveColor(selectedButton) {
+    colorButtons.forEach(function(button) {
+        button.classList.remove("active");
+    });
+
+    selectedButton.classList.add("active");
+}
+
 greenBtn.addEventListener("click", function() {
     speaker.src = "img/greenspeaker.png";
 });
