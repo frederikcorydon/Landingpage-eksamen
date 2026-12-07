@@ -15,6 +15,7 @@ closeBtn.addEventListener("click", function() {
 });
 
 const speaker = document.getElementById("speaker");
+const productArea = document.querySelector(".hero-product-area");
 
 const greenBtn = document.getElementById("greenBtn");
 const pinkBtn = document.getElementById("pinkBtn");
