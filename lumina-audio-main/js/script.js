@@ -36,22 +36,25 @@ function updateActiveColor(selectedButton) {
 greenBtn.addEventListener("click", function() {
     speaker.src = "img/greenspeaker.png";
     updateActiveColor(greenBtn);
-    productArea.style.setProperty("--glow", "rgba(87, 114, 83, 0.65)");
+    productArea.style.setProperty("--glow", "rgb(87, 114, 83)");
 });
 
 pinkBtn.addEventListener("click", function() {
     speaker.src = "img/pink--removebg-preview.png";
     updateActiveColor(pinkBtn);
+    productArea.style.setProperty("--glow", "#EAE2ED");
 });
 
 purpleBtn.addEventListener("click", function() {
     speaker.src = "img/purplespeaker.png";
     updateActiveColor(purpleBtn);
+    productArea.style.setProperty("--glow", "rgb(181, 154, 203)");
 });
 
 beigeBtn.addEventListener("click", function() {
     speaker.src = "img/beigespeaker.png";
     updateActiveColor(beigeBtn);
+    productArea.style.setProperty("--glow", "#D6CEAC");
 });
 
 // Lifestyle Carousel
