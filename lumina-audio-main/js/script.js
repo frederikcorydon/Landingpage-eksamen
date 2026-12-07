@@ -34,18 +34,22 @@ function updateActiveColor(selectedButton) {
 
 greenBtn.addEventListener("click", function() {
     speaker.src = "img/greenspeaker.png";
+    updateActiveColor(greenBtn);
 });
 
 pinkBtn.addEventListener("click", function() {
     speaker.src = "img/pink--removebg-preview.png";
+    updateActiveColor(pinkBtn);
 });
 
 purpleBtn.addEventListener("click", function() {
     speaker.src = "img/purplespeaker.png";
+    updateActiveColor(purpleBtn);
 });
 
 beigeBtn.addEventListener("click", function() {
     speaker.src = "img/beigespeaker.png";
+    updateActiveColor(beigeBtn);
 });
 
 // Lifestyle Carousel
