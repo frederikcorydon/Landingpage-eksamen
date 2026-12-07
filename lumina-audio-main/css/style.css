@@ -47,6 +47,7 @@ header a {
     display: flex;
     align-items: center;
     gap: 36px;
+    
 }
 
 /* Placerer brand og navigation på hver sin side af headeren */
@@ -57,6 +58,13 @@ header > nav {
     display: flex;
     align-items: center;
     justify-content: space-between;
+
+    font-family: "MuseoModerno", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: 2px;
+
 }
 
 /* Samler logo og LUMINA Audio-navnet på én række */
