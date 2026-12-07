@@ -140,6 +140,7 @@ header > nav {
     align-items: center;
     justify-content: center;
     position: relative;
+    --glow: rgba(214, 159, 172, 0.65);
 
 }
 
@@ -151,11 +152,12 @@ header > nav {
     width: 650px;
     height: 420px;
 
-    background: rgba(214, 159, 172, 0.65);
+    background: var(--glow);
     filter: blur(80px);
     border-radius: 50%;
 
     z-index: 0;
+    transition: background 0.4s ease-in-out;
 }
 
 /* Størrelse og skalering af produktbilledet */
