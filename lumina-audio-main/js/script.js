@@ -42,7 +42,7 @@ greenBtn.addEventListener("click", function() {
 pinkBtn.addEventListener("click", function() {
     speaker.src = "img/pink--removebg-preview.png";
     updateActiveColor(pinkBtn);
-    productArea.style.setProperty("--glow", "#EAE2ED");
+    productArea.style.setProperty("--glow", "rgba(214, 159, 172, 0.65)");
 });
 
 purpleBtn.addEventListener("click", function() {
