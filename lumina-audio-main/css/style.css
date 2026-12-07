@@ -210,6 +210,18 @@ header > nav {
     cursor: pointer;
 }
 
+.order-area {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.product-price {
+    font-family: "MuseoModerno", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
 /* Styling af "modal"-knappen (pop-up vinduet) */ 
 
 .modal {
