@@ -508,16 +508,17 @@ header > nav {
     background:#C8cec0;
     box-shadow: 0 -1px 5px 0 rgba(46, 38, 33, 0.05) inset, 0 1px 2px 0 rgba(255, 255, 255, 0.62) inset, 0 14px 34px 0 rgba(38, 33, 28, 0.10);
     backdrop-filter: blur(15px);
-    padding-top: 20px;
-    padding-bottom: 20px;
+    padding-top: 100px;
+    padding-bottom: 100px;
 }
 
 .social-connect-image {
-    width: 50%;
+    width: 70%;
 }
 
 .social-connect-image img {
-    max-width: 100%;
+    width: 70%;
+    max-width: none;
     height: auto;
 }
 
