@@ -164,6 +164,13 @@ header > nav {
     z-index: 1;
 }
 
+/* Placering af navigationspilen */
+.scroll-arrow {position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);}/* Størrelse på navigationspilen */
+.scroll-arrow img {width: 40px;}
+
 /* Styling af "Order now"-knappen */
 .hero-button {
     padding: 16px 28px;
